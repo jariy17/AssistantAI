@@ -1,0 +1,86 @@
+2025-06-06 16:56:39,691 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 16:56:39,691 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 16:57:46,409 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 16:57:46,409 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 16:59:28,777 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-06 16:59:28,778 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-06 17:00:17,197 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-06 17:00:17,198 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-06 17:02:19,788 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 17:02:19,788 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 17:19:04,142 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-06 17:19:04,142 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-06 17:20:19,080 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 17:20:19,080 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:03:30,225 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:03:30,225 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:12:28,533 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-06 20:12:28,534 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-06 20:15:18,183 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-06 20:15:18,183 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-06 20:15:44,384 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:15:44,384 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:22:50,082 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-06 20:22:50,082 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-06 20:26:35,133 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:26:35,133 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:30:39,951 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:30:39,952 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:52:49,008 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:52:49,008 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:54:31,843 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:54:31,843 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:56:00,038 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:56:00,038 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 20:57:35,486 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 20:57:35,486 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 21:06:46,169 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 21:06:46,169 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 21:15:38,603 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 21:15:38,603 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-06 21:25:15,322 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-06 21:25:15,323 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-07 22:24:32,322 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-07 22:24:32,323 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-07 22:37:12,533 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-07 22:37:12,533 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-07 22:42:52,274 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-07 22:42:52,274 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-07 22:48:31,077 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-07 22:48:31,077 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-07 22:50:53,764 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-07 22:50:53,764 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-07 22:57:58,538 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-07 22:57:58,538 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 00:12:01,473 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 00:12:01,473 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 00:19:59,597 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 00:19:59,598 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 00:21:11,435 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: date
+2025-06-08 00:21:11,436 - assistant_agi.tools.datetime_tool - INFO - Returning date information
+2025-06-08 00:21:49,336 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 00:21:49,336 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 00:32:34,792 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 00:32:34,793 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 00:47:13,198 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 00:47:13,198 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 00:54:59,871 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 00:54:59,871 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 01:03:31,388 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 01:03:31,388 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 01:07:51,639 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 01:07:51,639 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 01:16:46,745 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 01:16:46,745 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 01:18:32,422 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 01:18:32,422 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 01:37:09,492 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 01:37:09,492 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 01:59:38,254 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 01:59:38,254 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-08 12:47:22,070 - assistant_agi.tools.datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-08 12:47:22,070 - assistant_agi.tools.datetime_tool - INFO - Returning full datetime information
+2025-06-13 08:17:48,735 - datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-13 08:17:48,735 - datetime_tool - INFO - Returning full datetime information
+2025-06-13 10:42:10,402 - datetime_tool - INFO - Getting current datetime with format_type: full
+2025-06-13 10:42:10,403 - datetime_tool - INFO - Returning full datetime information

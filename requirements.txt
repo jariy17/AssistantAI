@@ -1,0 +1,8 @@
+requests>=2.28.0
+numpy>=1.22.0
+pandas>=1.4.0
+strands-agents
+strands-agents-tools
+colorama>=0.4.6
+halo>=0.0.31
+rich>=14.0.0

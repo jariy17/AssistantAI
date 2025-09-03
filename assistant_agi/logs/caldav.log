@@ -1,0 +1,147 @@
+2025-06-08 01:59:46,209 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 01:59:46,209 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 01:59:46,209 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-09
+2025-06-08 01:59:46,210 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 01:59:46,210 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Personal
+2025-06-08 01:59:47,531 - assistant_agi.tools.caldav_tool - ERROR - Calendar 'Personal' not found
+2025-06-08 01:59:51,002 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_calendars
+2025-06-08 01:59:51,002 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 01:59:52,057 - assistant_agi.tools.caldav_tool - INFO - Found 5 calendars
+2025-06-08 01:59:56,967 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 01:59:56,967 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 01:59:56,967 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-09
+2025-06-08 01:59:56,967 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 01:59:56,968 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Work
+2025-06-08 01:59:58,165 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Work'
+2025-06-08 02:00:02,044 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 02:00:02,045 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 02:00:02,045 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-09
+2025-06-08 02:00:02,045 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 02:00:02,045 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Home
+2025-06-08 02:00:03,316 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Home'
+2025-06-08 02:00:06,996 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 02:00:06,996 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 02:00:06,996 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-09
+2025-06-08 02:00:06,996 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 02:00:06,996 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Calendar
+2025-06-08 02:00:08,241 - assistant_agi.tools.caldav_tool - INFO - Found 2 events in calendar 'Calendar'
+2025-06-08 02:00:12,376 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 02:00:12,376 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 02:00:12,376 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-09
+2025-06-08 02:00:12,377 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 02:00:12,377 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Alex / Jay
+2025-06-08 02:00:13,861 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Alex / Jay'
+2025-06-08 02:00:19,032 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 02:00:19,032 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 02:00:19,032 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-09
+2025-06-08 02:00:19,032 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 02:00:19,033 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Reminders ⚠️
+2025-06-08 02:00:19,961 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Reminders ⚠️'
+2025-06-08 12:47:24,939 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_calendars
+2025-06-08 12:47:24,939 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 12:47:27,559 - assistant_agi.tools.caldav_tool - INFO - Found 5 calendars
+2025-06-08 12:47:31,829 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 12:47:31,830 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 12:47:31,830 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-01
+2025-06-08 12:47:31,830 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-30
+2025-06-08 12:47:31,830 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Work
+2025-06-08 12:47:33,186 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Work'
+2025-06-08 12:47:36,272 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 12:47:36,272 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 12:47:36,272 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-01
+2025-06-08 12:47:36,272 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-30
+2025-06-08 12:47:36,272 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Home
+2025-06-08 12:47:37,263 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Home'
+2025-06-08 12:47:40,734 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 12:47:40,734 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 12:47:40,734 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-01
+2025-06-08 12:47:40,734 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-30
+2025-06-08 12:47:40,734 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Calendar
+2025-06-08 12:47:41,956 - assistant_agi.tools.caldav_tool - INFO - Found 10 events in calendar 'Calendar'
+2025-06-08 12:47:47,747 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 12:47:47,747 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 12:47:47,748 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-01
+2025-06-08 12:47:47,748 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-30
+2025-06-08 12:47:47,748 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Reminders ⚠️
+2025-06-08 12:47:49,297 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Reminders ⚠️'
+2025-06-08 12:47:56,883 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 12:47:56,883 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 12:47:56,883 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-01
+2025-06-08 12:47:56,883 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-30
+2025-06-08 12:47:56,883 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Alex / Jay
+2025-06-08 12:47:58,350 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Alex / Jay'
+2025-06-08 13:42:46,527 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_calendars
+2025-06-08 13:42:46,527 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:42:47,816 - assistant_agi.tools.caldav_tool - INFO - Found 5 calendars
+2025-06-08 13:42:51,909 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:42:51,909 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:42:51,910 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:42:51,910 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-14
+2025-06-08 13:42:51,910 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Work
+2025-06-08 13:42:52,980 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Work'
+2025-06-08 13:42:56,111 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:42:56,111 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:42:56,111 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:42:56,111 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-14
+2025-06-08 13:42:56,112 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Home
+2025-06-08 13:42:57,356 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Home'
+2025-06-08 13:43:00,269 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:43:00,270 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:43:00,270 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:43:00,270 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-14
+2025-06-08 13:43:00,270 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Calendar
+2025-06-08 13:43:01,637 - assistant_agi.tools.caldav_tool - INFO - Found 4 events in calendar 'Calendar'
+2025-06-08 13:51:01,798 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_calendars
+2025-06-08 13:51:01,798 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:51:02,919 - assistant_agi.tools.caldav_tool - INFO - Found 5 calendars
+2025-06-08 13:51:14,601 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:51:14,602 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:51:14,602 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:51:14,602 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 13:51:14,602 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Work
+2025-06-08 13:51:15,646 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Work'
+2025-06-08 13:51:25,716 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:51:25,717 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:51:25,717 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:51:25,717 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 13:51:25,717 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Home
+2025-06-08 13:51:26,796 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Home'
+2025-06-08 13:51:37,262 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:51:37,262 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:51:37,262 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:51:37,263 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 13:51:37,263 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Calendar
+2025-06-08 13:51:38,250 - assistant_agi.tools.caldav_tool - INFO - Found 3 events in calendar 'Calendar'
+2025-06-08 13:51:49,843 - assistant_agi.tools.caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-08 13:51:49,844 - assistant_agi.tools.caldav_tool - INFO - Parameters received:
+2025-06-08 13:51:49,844 - assistant_agi.tools.caldav_tool - INFO -   - start_date: 2025-06-08
+2025-06-08 13:51:49,844 - assistant_agi.tools.caldav_tool - INFO -   - end_date: 2025-06-10
+2025-06-08 13:51:49,844 - assistant_agi.tools.caldav_tool - INFO -   - calendar_name: Alex / Jay
+2025-06-08 13:51:50,977 - assistant_agi.tools.caldav_tool - INFO - Found 0 events in calendar 'Alex / Jay'
+2025-06-13 08:17:44,337 - caldav_tool - INFO - CalDAV calendar tool called with action: list_calendars
+2025-06-13 08:17:44,337 - caldav_tool - INFO - Parameters received:
+2025-06-13 08:17:45,687 - caldav_tool - INFO - Found 5 calendars
+2025-06-13 08:17:53,348 - caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-13 08:17:53,348 - caldav_tool - INFO - Parameters received:
+2025-06-13 08:17:53,348 - caldav_tool - INFO -   - start_date: 2025-06-13T17:00:00
+2025-06-13 08:17:53,348 - caldav_tool - INFO -   - end_date: 2025-06-13T23:59:59
+2025-06-13 08:17:53,349 - caldav_tool - INFO -   - calendar_name: Work
+2025-06-13 08:17:54,641 - caldav_tool - INFO - Found 0 events in calendar 'Work'
+2025-06-13 08:17:59,221 - caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-13 08:17:59,222 - caldav_tool - INFO - Parameters received:
+2025-06-13 08:17:59,222 - caldav_tool - INFO -   - start_date: 2025-06-13T17:00:00
+2025-06-13 08:17:59,222 - caldav_tool - INFO -   - end_date: 2025-06-13T23:59:59
+2025-06-13 08:17:59,222 - caldav_tool - INFO -   - calendar_name: Home
+2025-06-13 08:18:00,513 - caldav_tool - INFO - Found 0 events in calendar 'Home'
+2025-06-13 08:18:05,339 - caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-13 08:18:05,339 - caldav_tool - INFO - Parameters received:
+2025-06-13 08:18:05,339 - caldav_tool - INFO -   - start_date: 2025-06-13T17:00:00
+2025-06-13 08:18:05,339 - caldav_tool - INFO -   - end_date: 2025-06-13T23:59:59
+2025-06-13 08:18:05,339 - caldav_tool - INFO -   - calendar_name: Calendar
+2025-06-13 08:18:06,616 - caldav_tool - INFO - Found 1 events in calendar 'Calendar'
+2025-06-13 10:09:57,296 - caldav_tool - INFO - CalDAV calendar tool called with action: list_events
+2025-06-13 10:09:57,296 - caldav_tool - INFO - Parameters received:
+2025-06-13 10:09:57,296 - caldav_tool - INFO -   - start_date: 2025-06-13T18:00:00
+2025-06-13 10:09:57,296 - caldav_tool - INFO -   - end_date: 2025-06-13T23:59:59
+2025-06-13 10:09:57,297 - caldav_tool - INFO -   - calendar_name: Calendar
+2025-06-13 10:09:59,009 - caldav_tool - INFO - Found 1 events in calendar 'Calendar'

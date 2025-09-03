@@ -1,0 +1,147 @@
+2025-06-06 16:55:35,931 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 16:55:36,420 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 16:55:36,601 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 16:56:42,771 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 16:56:42,985 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 16:56:43,088 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 16:57:44,152 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 16:57:44,429 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 16:57:44,606 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 16:59:26,070 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 16:59:26,252 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 16:59:26,432 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 17:00:14,401 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 17:00:14,627 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.11
+2025-06-06 17:00:14,792 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 17:01:59,050 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 17:01:59,273 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 17:01:59,454 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 17:19:01,329 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 17:19:01,612 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 17:19:01,795 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 17:20:16,705 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 17:20:16,951 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.11
+2025-06-06 17:20:17,067 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:03:24,973 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:03:25,232 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:03:25,408 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:12:25,293 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:12:25,554 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:12:25,750 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:15:14,980 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:15:15,172 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:15:15,352 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:15:46,020 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:15:46,263 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:15:46,363 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:22:51,841 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:22:52,072 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:22:52,243 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:26:33,265 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:26:33,529 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:26:33,731 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:30:37,691 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:30:37,946 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.11
+2025-06-06 20:30:38,131 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:52:46,688 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:52:46,945 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:52:47,123 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:54:29,948 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:54:30,158 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:54:30,323 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:55:57,562 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:55:57,756 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 20:55:57,932 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 20:57:32,834 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 20:57:33,035 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.11
+2025-06-06 20:57:33,205 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 21:06:43,608 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 21:06:43,863 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 21:06:44,042 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 21:15:36,406 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 21:15:36,661 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 21:15:36,833 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-06 21:25:12,927 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-06 21:25:13,187 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.27
+2025-06-06 21:25:13,363 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-07 22:24:30,693 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-07 22:24:30,859 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-07 22:24:30,960 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-07 22:37:14,378 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-07 22:37:14,543 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-07 22:37:14,656 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-07 22:42:53,794 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-07 22:42:53,946 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-07 22:42:54,057 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-07 22:48:29,359 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-07 22:48:29,528 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-07 22:48:29,637 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-07 22:50:55,296 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-07 22:50:55,413 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-07 22:50:55,525 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-07 22:58:00,291 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-07 22:58:00,427 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-07 22:58:00,550 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:12:04,893 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:12:05,057 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 00:12:05,160 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:19:57,574 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:19:57,710 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 00:19:57,831 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:21:13,305 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:21:13,406 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 00:21:13,470 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:21:51,462 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:21:51,570 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 00:21:51,631 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:32:37,187 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:32:37,447 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 00:32:37,554 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:47:16,911 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:47:17,167 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 00:47:17,273 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 00:55:02,251 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 00:55:02,405 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 72.21.196.64
+2025-06-08 00:55:02,783 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 01:03:32,888 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 01:03:33,037 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 01:03:33,138 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 01:07:53,241 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 01:07:53,363 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 01:07:53,474 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 01:16:44,864 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 01:16:45,020 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 01:16:45,120 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 01:37:07,273 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 01:37:07,419 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 72.21.196.64
+2025-06-08 01:37:07,522 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 13:37:23,416 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 13:37:24,945 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 13:37:25,165 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 13:42:21,336 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 13:42:21,484 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.128
+2025-06-08 13:42:21,584 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-08 13:48:16,004 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-08 13:48:16,138 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 72.21.196.64
+2025-06-08 13:48:16,238 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-09 16:41:24,812 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-09 16:41:25,013 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.0
+2025-06-09 16:41:25,138 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-09 16:43:12,050 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-09 16:43:12,226 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.95.4.0
+2025-06-09 16:43:12,355 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Dublin, Ohio, United States
+2025-06-10 14:07:00,942 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-10 14:07:01,044 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 72.21.198.67
+2025-06-10 14:07:01,106 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-13 08:13:05,495 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-13 08:13:05,646 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.143
+2025-06-13 08:13:05,745 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-13 08:13:05,948 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-13 08:13:06,054 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.143
+2025-06-13 08:13:06,114 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-13 08:15:00,815 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-13 08:15:00,921 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.143
+2025-06-13 08:15:01,016 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
+2025-06-13 08:15:01,133 - assistant_agi.tools.location_tool - INFO - Getting location information for IP: current
+2025-06-13 08:15:01,241 - assistant_agi.tools.location_tool - INFO - Detected current public IP: 52.94.133.143
+2025-06-13 08:15:01,308 - assistant_agi.tools.location_tool - INFO - Successfully retrieved location: Ashburn, Virginia, United States
